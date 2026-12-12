@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Postfiatd AMM Pricing and LP-Token Pack</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.55}
+code{background:#eee;padding:0 .25rem;border-radius:3px}
+</style>
+</head>
+<body>
+<h1>Postfiatd AMM Pricing and LP-Token Pack</h1>
+<p>Source-referenced assessment of postfiatd AMM pricing, LP-token
+issuance/redemption, trading-fee voting, and the auction slot,
+pinned to postfiatd commit
+<code>0085a1ff885d6a446369cf73a4430f75af22be55</code>.</p>
+<p><strong>Measured:</strong> 25 pinned input files, 46 anchors,
+7 AMM transaction types, 10 ltAMM fields, 165 harness cases,
+0 failures, 165 distinct per-case SHA-256 digests.</p>
+<p><strong>Headline:</strong> the Equation 3 comment in
+<code>AMMHelpers.cpp</code> has the wrong sign under the square
+root; the trading fee is voter-weighted over voting LPs only;
+the discounted auction fee is integer division by 10, so fees
+below 10 units discount to zero; the pool creator receives the
+auction slot free.</p>
+<ul>
+<li><a href="amm-report.md">amm-report.md</a> — assessment, claims C1-C18</li>
+<li><a href="amm-inventory.md">amm-inventory.md</a> — script-extracted inventory</li>
+<li><a href="claim-evidence-index.md">claim-evidence-index.md</a> — claim mapping</li>
+<li><a href="PERMALINKS.md">PERMALINKS.md</a> — pinned source permalinks</li>
+<li><a href="fresh-clone-repro.md">fresh-clone-repro.md</a> — reproduction</li>
+<li><a href="scripts/outputs/amm_harness.log">amm_harness.log</a> — unedited harness log</li>
+<li><a href="scripts/outputs/extract_inventory.log">extract_inventory.log</a> — unedited extractor log</li>
+<li><a href="scripts/outputs/SHA256SUMS">SHA256SUMS</a> — digest manifest</li>
+<li><a href="scripts/outputs/inventories.json">inventories.json</a> — machine-readable inventory</li>
+</ul>
+<p>Reproduce: <code>cd scripts &amp;&amp; sh run_all.sh --verify-digests</code></p>
+</body>
+</html>
