@@ -1,0 +1,20 @@
+extract_inventory: pinned commit 0085a1ff885d6a446369cf73a4430f75af22be55
+extract_inventory: input files 25
+extract_inventory: constants 10 asserted
+extract_inventory: constant AUCTION_SLOT_DISCOUNTED_FEE_FRACTION=10
+extract_inventory: constant AUCTION_SLOT_FEE_SCALE_FACTOR=100000
+extract_inventory: constant AUCTION_SLOT_INTERVAL_DURATION=4320
+extract_inventory: constant AUCTION_SLOT_MAX_AUTH_ACCOUNTS=4
+extract_inventory: constant AUCTION_SLOT_MIN_FEE_FRACTION=25
+extract_inventory: constant AUCTION_SLOT_TIME_INTERVALS=20
+extract_inventory: constant TOTAL_TIME_SLOT_SECS=86400
+extract_inventory: constant TRADING_FEE_THRESHOLD=1000
+extract_inventory: constant VOTE_MAX_SLOTS=8
+extract_inventory: constant VOTE_WEIGHT_SCALE_FACTOR=100000
+extract_inventory: AMM transactions 7 codes [31, 35, 36, 37, 38, 39, 40]
+extract_inventory: ltAMM fields 10 code 0x0079
+extract_inventory: AMM feature rows 7
+extract_inventory: tx flags 8
+extract_inventory: result codes 8
+extract_inventory: anchors 46 resolved
+extract_inventory: ALL CHECKS PASSED

@@ -1,0 +1,664 @@
+{
+  "anchors": [
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "TRADING_FEE_THRESHOLD",
+      "line": 31
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "TOTAL_TIME_SLOT_SECS",
+      "line": 34
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "AUCTION_SLOT_TIME_INTERVALS",
+      "line": 35
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "AUCTION_SLOT_MAX_AUTH_ACCOUNTS",
+      "line": 36
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "AUCTION_SLOT_FEE_SCALE_FACTOR",
+      "line": 37
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "AUCTION_SLOT_DISCOUNTED_FEE_FRACTION",
+      "line": 38
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "AUCTION_SLOT_MIN_FEE_FRACTION",
+      "line": 39
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "VOTE_MAX_SLOTS",
+      "line": 44
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "VOTE_WEIGHT_SCALE_FACTOR",
+      "line": 45
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "getFee impl",
+      "line": 103
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "feeMult impl",
+      "line": 112
+    },
+    {
+      "file": "include/xrpl/protocol/AMMCore.h",
+      "label": "feeMultHalf impl",
+      "line": 121
+    },
+    {
+      "file": "src/libxrpl/protocol/AMMCore.cpp",
+      "label": "ammLPTCurrency impl",
+      "line": 43
+    },
+    {
+      "file": "src/libxrpl/protocol/AMMCore.cpp",
+      "label": "LPT currency code 0x03",
+      "line": 46
+    },
+    {
+      "file": "src/libxrpl/protocol/AMMCore.cpp",
+      "label": "invalidAMMAsset impl",
+      "line": 66
+    },
+    {
+      "file": "src/libxrpl/protocol/AMMCore.cpp",
+      "label": "ammAuctionTimeSlot impl",
+      "line": 108
+    },
+    {
+      "file": "src/libxrpl/protocol/AMMCore.cpp",
+      "label": "ammEnabled impl",
+      "line": 131
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "ammLPTokens impl",
+      "line": 25
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "invariant comment",
+      "line": 30
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "lpTokensOut impl",
+      "line": 45
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "lpTokensOut code sign",
+      "line": 54
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "lpTokensOut comment sign",
+      "line": 40
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "ammAssetIn impl",
+      "line": 80
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "lpTokensIn impl",
+      "line": 112
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "ammAssetOut impl",
+      "line": 145
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+      "label": "adjustLPTokens impl",
+      "line": 173
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMUtils.cpp",
+      "label": "getTradingFee impl",
+      "line": 179
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMUtils.cpp",
+      "label": "initializeFeeAuctionVote impl",
+      "line": 340
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMUtils.cpp",
+      "label": "creator auction free comment",
+      "line": 357
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AMMUtils.cpp",
+      "label": "deleteAMMAccount impl",
+      "line": 283
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMCreate.cpp",
+      "label": "AMMCreate fee bound",
+      "line": 65
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMCreate.cpp",
+      "label": "AMMCreate lpTokens",
+      "line": 250
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMDeposit.cpp",
+      "label": "AMMDeposit equalDepositLimit",
+      "line": 721
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMVote.cpp",
+      "label": "AMMVote fee bound",
+      "line": 46
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMVote.cpp",
+      "label": "AMMVote weighted fee",
+      "line": 203
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMBid.cpp",
+      "label": "AMMBid auth bound",
+      "line": 70
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMBid.cpp",
+      "label": "AMMBid minSlotPrice",
+      "line": 210
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMBid.cpp",
+      "label": "AMMBid slot0 price",
+      "line": 330
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMBid.cpp",
+      "label": "AMMBid decay price",
+      "line": 332
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMBid.cpp",
+      "label": "AMMBid refund",
+      "line": 343
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/AMMDelete.cpp",
+      "label": "AMMDelete not-empty",
+      "line": 55
+    },
+    {
+      "file": "src/xrpld/rpc/detail/Handler.cpp",
+      "label": "amm_info RPC handler",
+      "line": 97
+    },
+    {
+      "file": "include/xrpl/protocol/digest.h",
+      "label": "sha512Half definition",
+      "line": 167
+    },
+    {
+      "file": "include/xrpl/basics/Number.h",
+      "label": "Number rounding nearest-even",
+      "line": 327
+    },
+    {
+      "file": "src/libxrpl/protocol/UintTypes.cpp",
+      "label": "currency isoCodeOffset",
+      "line": 46
+    },
+    {
+      "file": "src/xrpld/rpc/handlers/AMMInfo.cpp",
+      "label": "doAMMInfo impl",
+      "line": 76
+    }
+  ],
+  "constants": {
+    "AUCTION_SLOT_DISCOUNTED_FEE_FRACTION": 10,
+    "AUCTION_SLOT_FEE_SCALE_FACTOR": 100000,
+    "AUCTION_SLOT_INTERVAL_DURATION": 4320,
+    "AUCTION_SLOT_MAX_AUTH_ACCOUNTS": 4,
+    "AUCTION_SLOT_MIN_FEE_FRACTION": 25,
+    "AUCTION_SLOT_TIME_INTERVALS": 20,
+    "TOTAL_TIME_SLOT_SECS": 86400,
+    "TRADING_FEE_THRESHOLD": 1000,
+    "VOTE_MAX_SLOTS": 8,
+    "VOTE_WEIGHT_SCALE_FACTOR": 100000
+  },
+  "features": [
+    {
+      "kind": "FIX",
+      "line": 44,
+      "name": "AMMClawbackRounding",
+      "supported": "yes",
+      "vote": "DefaultNo"
+    },
+    {
+      "kind": "FIX",
+      "line": 49,
+      "name": "AMMv1_3",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FEATURE",
+      "line": 62,
+      "name": "AMMClawback",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FIX",
+      "line": 63,
+      "name": "AMMv1_2",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FIX",
+      "line": 73,
+      "name": "AMMv1_1",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FIX",
+      "line": 78,
+      "name": "AMMOverflowOffer",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FEATURE",
+      "line": 85,
+      "name": "AMM",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    }
+  ],
+  "input_files": [
+    "include/xrpl/protocol/AMMCore.h",
+    "src/libxrpl/protocol/AMMCore.cpp",
+    "src/xrpld/app/misc/AMMUtils.h",
+    "src/xrpld/app/misc/AMMHelpers.h",
+    "src/xrpld/app/misc/detail/AMMUtils.cpp",
+    "src/xrpld/app/misc/detail/AMMHelpers.cpp",
+    "src/xrpld/app/tx/detail/AMMCreate.cpp",
+    "src/xrpld/app/tx/detail/AMMDeposit.cpp",
+    "src/xrpld/app/tx/detail/AMMWithdraw.cpp",
+    "src/xrpld/app/tx/detail/AMMVote.cpp",
+    "src/xrpld/app/tx/detail/AMMBid.cpp",
+    "src/xrpld/app/tx/detail/AMMDelete.cpp",
+    "src/xrpld/app/tx/detail/AMMClawback.cpp",
+    "src/xrpld/rpc/handlers/AMMInfo.cpp",
+    "src/xrpld/rpc/detail/Handler.cpp",
+    "include/xrpl/protocol/detail/transactions.macro",
+    "include/xrpl/protocol/detail/ledger_entries.macro",
+    "include/xrpl/protocol/detail/features.macro",
+    "include/xrpl/protocol/TxFlags.h",
+    "include/xrpl/protocol/TER.h",
+    "src/libxrpl/protocol/TER.cpp",
+    "src/test/app/AMMCalc_test.cpp",
+    "include/xrpl/protocol/digest.h",
+    "include/xrpl/basics/Number.h",
+    "src/libxrpl/protocol/UintTypes.cpp"
+  ],
+  "ledger_entry": {
+    "code": "0x0079",
+    "fields": [
+      {
+        "field": "sfAccount",
+        "requirement": "soeREQUIRED"
+      },
+      {
+        "field": "sfTradingFee",
+        "requirement": "soeDEFAULT"
+      },
+      {
+        "field": "sfVoteSlots",
+        "requirement": "soeOPTIONAL"
+      },
+      {
+        "field": "sfAuctionSlot",
+        "requirement": "soeOPTIONAL"
+      },
+      {
+        "field": "sfLPTokenBalance",
+        "requirement": "soeREQUIRED"
+      },
+      {
+        "field": "sfAsset",
+        "requirement": "soeREQUIRED"
+      },
+      {
+        "field": "sfAsset2",
+        "requirement": "soeREQUIRED"
+      },
+      {
+        "field": "sfOwnerNode",
+        "requirement": "soeREQUIRED"
+      },
+      {
+        "field": "sfPreviousTxnID",
+        "requirement": "soeOPTIONAL"
+      },
+      {
+        "field": "sfPreviousTxnLgrSeq",
+        "requirement": "soeOPTIONAL"
+      }
+    ],
+    "line": 391,
+    "type": "ltAMM"
+  },
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "result_codes": [
+    {
+      "code_name": "temBAD_AMM_TOKENS",
+      "header_line": 129,
+      "numeric": null,
+      "text": "Malformed: Invalid LPTokens."
+    },
+    {
+      "code_name": "terNO_AMM",
+      "header_line": 227,
+      "numeric": null,
+      "text": "AMM doesn't exist for the asset pair."
+    },
+    {
+      "code_name": "tecAMM_BALANCE",
+      "header_line": 329,
+      "numeric": 163,
+      "text": "AMM has invalid balance."
+    },
+    {
+      "code_name": "tecAMM_FAILED",
+      "header_line": 330,
+      "numeric": 164,
+      "text": "AMM transaction failed."
+    },
+    {
+      "code_name": "tecAMM_INVALID_TOKENS",
+      "header_line": 331,
+      "numeric": 165,
+      "text": "AMM invalid LP tokens."
+    },
+    {
+      "code_name": "tecAMM_EMPTY",
+      "header_line": 332,
+      "numeric": 166,
+      "text": "AMM is in empty state."
+    },
+    {
+      "code_name": "tecAMM_NOT_EMPTY",
+      "header_line": 333,
+      "numeric": 167,
+      "text": "AMM is not in empty state."
+    },
+    {
+      "code_name": "tecAMM_ACCOUNT",
+      "header_line": 334,
+      "numeric": 168,
+      "text": "This operation is not allowed on an AMM Account."
+    }
+  ],
+  "rpc": [
+    {
+      "file": "src/xrpld/rpc/detail/Handler.cpp",
+      "line": 97,
+      "method": "amm_info",
+      "role": "USER"
+    }
+  ],
+  "transactions": [
+    {
+      "code": 31,
+      "feature": "featureAMMClawback",
+      "fields": [
+        {
+          "field": "sfHolder",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAsset",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAsset2",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAmount",
+          "requirement": "soeOPTIONAL"
+        }
+      ],
+      "line": 421,
+      "name": "AMMClawback",
+      "privileges": "mayDeleteAcct | overrideFreeze",
+      "tt": "ttAMM_CLAWBACK"
+    },
+    {
+      "code": 35,
+      "feature": "featureAMM",
+      "fields": [
+        {
+          "field": "sfAmount",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAmount2",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfTradingFee",
+          "requirement": "soeREQUIRED"
+        }
+      ],
+      "line": 436,
+      "name": "AMMCreate",
+      "privileges": "createPseudoAcct",
+      "tt": "ttAMM_CREATE"
+    },
+    {
+      "code": 36,
+      "feature": "featureAMM",
+      "fields": [
+        {
+          "field": "sfAsset",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAsset2",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAmount",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfAmount2",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfEPrice",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfLPTokenOut",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfTradingFee",
+          "requirement": "soeOPTIONAL"
+        }
+      ],
+      "line": 450,
+      "name": "AMMDeposit",
+      "privileges": "noPriv",
+      "tt": "ttAMM_DEPOSIT"
+    },
+    {
+      "code": 37,
+      "feature": "featureAMM",
+      "fields": [
+        {
+          "field": "sfAsset",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAsset2",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAmount",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfAmount2",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfEPrice",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfLPTokenIn",
+          "requirement": "soeOPTIONAL"
+        }
+      ],
+      "line": 468,
+      "name": "AMMWithdraw",
+      "privileges": "mayDeleteAcct",
+      "tt": "ttAMM_WITHDRAW"
+    },
+    {
+      "code": 38,
+      "feature": "featureAMM",
+      "fields": [
+        {
+          "field": "sfAsset",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAsset2",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfTradingFee",
+          "requirement": "soeREQUIRED"
+        }
+      ],
+      "line": 485,
+      "name": "AMMVote",
+      "privileges": "noPriv",
+      "tt": "ttAMM_VOTE"
+    },
+    {
+      "code": 39,
+      "feature": "featureAMM",
+      "fields": [
+        {
+          "field": "sfAsset",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAsset2",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfBidMin",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfBidMax",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfAuthAccounts",
+          "requirement": "soeOPTIONAL"
+        }
+      ],
+      "line": 499,
+      "name": "AMMBid",
+      "privileges": "noPriv",
+      "tt": "ttAMM_BID"
+    },
+    {
+      "code": 40,
+      "feature": "featureAMM",
+      "fields": [
+        {
+          "field": "sfAsset",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfAsset2",
+          "requirement": "soeREQUIRED"
+        }
+      ],
+      "line": 515,
+      "name": "AMMDelete",
+      "privileges": "mustDeleteAcct",
+      "tt": "ttAMM_DELETE"
+    }
+  ],
+  "tx_flags": [
+    {
+      "flag": "tfLPToken",
+      "line": 244,
+      "value": "0x00010000"
+    },
+    {
+      "flag": "tfWithdrawAll",
+      "line": 245,
+      "value": "0x00020000"
+    },
+    {
+      "flag": "tfOneAssetWithdrawAll",
+      "line": 246,
+      "value": "0x00040000"
+    },
+    {
+      "flag": "tfSingleAsset",
+      "line": 247,
+      "value": "0x00080000"
+    },
+    {
+      "flag": "tfTwoAsset",
+      "line": 248,
+      "value": "0x00100000"
+    },
+    {
+      "flag": "tfOneAssetLPToken",
+      "line": 249,
+      "value": "0x00200000"
+    },
+    {
+      "flag": "tfLimitLPToken",
+      "line": 250,
+      "value": "0x00400000"
+    },
+    {
+      "flag": "tfTwoAssetIfEmpty",
+      "line": 251,
+      "value": "0x00800000"
+    }
+  ]
+}
