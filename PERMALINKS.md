@@ -59,6 +59,6 @@ Pack-file permalink template:
 
 Placeholders for the publisher to fill after publication
 (the only placeholders in this pack):
-- Pack HEAD commit: `__PACK_HEAD__`
-- CI run URL: `__CI_RUN_URL__`
-- Pages URL: `__PAGES_URL__`
+- Pack HEAD commit: `60678ba69b206243ee90523dc3fc0898f092125f`
+- CI run URL: `https://github.com/araupooo/postfiatd-amm-pricing-lp-token/actions/runs/49039284406`
+- Pages URL: `https://araupooo.github.io/postfiatd-amm-pricing-lp-token/`
